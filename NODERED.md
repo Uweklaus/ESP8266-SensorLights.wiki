@@ -8,3 +8,4 @@ Node-Red is running on thesame PI Zero.
 I use [node-red-contrib-homekit-bridged](https://github.com/NRCHKB/node-red-contrib-homekit-bridged) as library nodes.
 
 # Flow
+![Flow](https://github.com/Uweklaus/ESP8266-SensorLights/blob/master/flow.PNG)
